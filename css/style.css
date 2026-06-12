@@ -1,0 +1,533 @@
+/* Загальні налаштування */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ========== Header ============ */
+.header {
+  display: flex;
+  background-color: #fff;
+  font-family: "Ultra", serif;
+  color: #000;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.navigationList {
+  display: flex;
+  list-style: none;
+}
+
+.navigationList a {
+  font-family: "DM Sans", sans-serif; /* Виправлено назву */
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  text-decoration: none;
+  padding: 10px 40px; /* Замість фіксованої ширини */
+  transition: 0.3s;
+}
+
+.navigationList a:hover {
+  background: #000;
+  color: #fff;
+}
+
+.btnContact {
+  border: none;
+  width: 138px;
+  height: 48px;
+  background: #000;
+  color: #fff;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btnContact:hover {
+  background: #f9bf77;
+  color: #000;
+}
+
+/* ========== Main Section ============ */
+.mainSection {
+  min-height: 791px;
+  height: auto;
+  display: flex;
+  background-image: url(../img/spikelets.svg);
+  background-repeat: no-repeat;
+  background-position: left center;
+}
+
+.headerInformation {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 791px;
+  background: rgba(231, 212, 190, 0.44);
+  padding: 0 50px;
+  text-align: left;
+}
+
+.mainImageWrapper {
+  width: 50%;
+}
+
+.mainImageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product {
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.headerInformation h2 {
+  font-family: "Ultra", serif;
+  font-size: 72px;
+  line-height: 1.1;
+  max-width: 470px;
+}
+
+.textInfo {
+  font-family: "DM Sans", sans-serif;
+  margin-top: 30px;
+  max-width: 470px;
+  line-height: 1.6;
+  font-size: 20px;
+}
+
+/* ========== About Section ============ */
+.aboutUs {
+  display: flex;
+  min-height: 800px;
+  margin: 100px 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.imagesSlider {
+  width: 50%;
+  position: relative; /* Робимо батьківським для абсолютних елементів */
+  height: 600px;
+  background-image: url(../img/Shape.png);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.bitmap {
+  position: absolute;
+  width: 370px;
+  z-index: 1;
+  left: 10%;
+  top: 0;
+}
+
+.bitmap2 {
+  position: absolute;
+  width: 411px;
+  z-index: 2;
+  left: 25%;
+  top: 35%;
+}
+
+.sliderControls {
+  position: absolute;
+  right: 0%;
+  bottom: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 3;
+}
+
+.arrowUp,
+.arrowDown {
+  width: 48px;
+  cursor: pointer;
+}
+
+.content {
+  width: 50%;
+  padding: 0 50px;
+}
+
+.content h2 {
+  font-family: "Ultra", serif;
+  font-size: 56px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.stepNumber {
+  font-family: "Oswald", sans-serif;
+  font-size: 24px;
+  color: #171818;
+}
+
+.textContent {
+  font-family: "DM Sans", sans-serif;
+  max-width: 370px;
+  color: rgba(51, 51, 51, 0.6);
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.listContent {
+  list-style: none;
+  font-family: "DM Sans", sans-serif;
+}
+
+.listContent li::before {
+  content: "•";
+  color: #f9bf77;
+  margin-right: 10px;
+}
+
+/*========
+======= reclam section 
+========*/
+.reclam {
+  display: flex;
+  margin: 10% 0 10% 0;
+  flex-direction: column;
+  justify-content: center;
+  height: 480px;
+  background-image: url(../img/Bitmap3.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+}
+
+.reclamContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.reclamContainer p {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.reclamContainer h2 {
+  font-family: "Ultra", serif;
+  width: 473px;
+  font-weight: 400;
+  font-size: 56px;
+  line-height: 64px;
+  color: #fff;
+  margin-top: 1%;
+}
+
+/*==============
+====  contact  
+===============*/
+
+.contactInformation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contactInformation p {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #171b1b;
+}
+
+.contactInformation h2 {
+  font-family: "Ultra", serif;
+  font-size: 56px;
+  line-height: 64px;
+  color: #171b1b;
+  margin-bottom: 5%;
+}
+
+.containerContact {
+  display: flex;
+  width: 50%;
+  justify-content: space-evenly;
+}
+
+.address,
+.phone {
+  font-family: "Oswald", sans-serif;
+  list-style: none;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  color: #000;
+}
+
+.contactUS {
+  margin: 5% 0 5% 0;
+  width: 170px;
+  height: 48px;
+  background-color: #fff;
+  border: 1px solid #696969;
+  color: #171b1b;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.contactUS:hover {
+  background-color: #fbb65f;
+  transition: 0.5s;
+  color: #fff;
+  border: none;
+}
+
+/*============= FOOTER =============*/
+
+footer {
+  display: flex;
+  background-color: #171b1b;
+  height: 268px;
+}
+
+.footerContainer {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.footerContainer h2 {
+  font-family: "Ultra", serif;
+  font-size: 40px;
+  color: #fff;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.menu,
+.service,
+.social {
+  list-style: none;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+}
+
+.click {
+  cursor: pointer;
+}
+
+/* ========== RESPONSIVE (Мобільна версія) ============ */
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 940px;
+  }
+
+  .headerInformation h2 {
+    font-size: 60px;
+  }
+
+  .imagesSlider {
+    height: 500px;
+  }
+
+  .bitmap {
+    width: 300px;
+  }
+  .bitmap2 {
+    width: 340px;
+  }
+}
+
+@media (max-width: 960px) {
+  .header {
+    padding: 20px;
+  }
+
+  .navigationList a {
+    padding: 10px 20px;
+  }
+
+  .headerInformation h2 {
+    font-size: 48px;
+  }
+
+  .sliderControls {
+    right: -9%;
+  }
+
+  .sliderControls img {
+    width: 28px;
+  }
+
+  .reclam {
+    text-align: center;
+  }
+
+  .content h2,
+  .reclamContainer h2,
+  .contactInformation h2 {
+    font-size: 42px;
+    line-height: 1.2;
+  }
+
+  .containerContact {
+    width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .mainSection {
+    flex-direction: column;
+    background-image: none;
+  }
+
+  .headerInformation {
+    width: 100%;
+    height: auto;
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .mainImageWrapper {
+    width: 100%;
+    height: 400px;
+  }
+
+  .aboutUs {
+    flex-direction: column;
+    margin: 60px 0;
+  }
+
+  .imagesSlider {
+    width: 100%;
+    height: 400px;
+    margin-bottom: 40px;
+  }
+
+  .content {
+    width: 100%;
+    text-align: center;
+  }
+
+  .textContent {
+    margin: 20px auto;
+  }
+
+  .listContent {
+    display: inline-block;
+    text-align: left;
+  }
+
+  .reclam {
+    height: 350px;
+    background-size: cover;
+    text-align: center;
+  }
+
+  footer {
+    height: auto;
+  }
+
+  .footerContainer {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .social li {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerInformation h2 {
+    font-size: 36px;
+  }
+
+  .textInfo {
+    font-size: 16px;
+  }
+
+  .bitmap {
+    width: 180px;
+    left: 2%;
+  }
+  .bitmap2 {
+    width: 200px;
+    left: 25%;
+    top: 25%;
+  }
+
+  .imagesSlider {
+    height: 300px;
+  }
+  .sliderControls {
+    right: 10%;
+  }
+
+  .content h2,
+  .reclamContainer h2,
+  .contactInformation h2 {
+    font-size: 32px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .containerContact {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .address,
+  .phone {
+    padding: 0;
+    text-align: center;
+  }
+  .social img {
+    margin-bottom: 10px;
+  }
+}
